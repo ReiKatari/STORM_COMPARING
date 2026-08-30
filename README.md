@@ -23,9 +23,6 @@ STORM COMPARING — инструмент для визуального и бин
 1. Скачайте инсталлятор `STORM_COMPARING_<версия>_Setup.exe` или архив `STORM_COMPARING_<версия>.zip` из секции **Releases** на GitHub.
 2. Запустите установку или используйте Portable-версию.
 
-## **Безопасность и цифровые подписи**
-Дистрибутив подписан сертификатом **CN=STORM SOFT, O=STORM EDEN** (SHA-256 Authenticode).
-
 ## **Благодарности**
 - **Команда Monaco Editor (Microsoft)** — за надежный движок сравнения текстовых данных.
 - **Eugene Myers** — за фундаментальный алгоритм поиска различий (Myers Diff Algorithm).
