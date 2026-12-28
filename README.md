@@ -61,12 +61,12 @@
 
 <div>
 
-**Ein Werkzeug fuer den visuellen und binaeren Vergleich von Dateien, Quellcode, Speicherabzuegen, ROM-Images und Verzeichnissen unter Windows.**
+**Ein Werkzeug für den visuellen und binaeren Vergleich von Dateien, Quellcode, Speicherabzuegen, ROM-Images und Verzeichnissen unter Windows.**
 
-- **Zeilenweiser und visueller Code-Diff**: Synchrones Scrollen, Syntaxhervorhebung fuer ueber 50 Sprachen und Erkennung verschobener Codebloecke.
-- **Binaervergleich fuer ROM und EXE**: Bytegenauer Vergleich beliebig grosser Binaerdateien und Speicherabzuege mit Hex-Offsets und Patch-Generator.
+- **Zeilenweiser und visueller Code-Diff**: Synchrones Scrollen, Syntaxhervorhebung für über 50 Sprachen und Erkennung verschobener Codebloecke.
+- **Binaervergleich für ROM und EXE**: Bytegenauer Vergleich beliebig grosser Binaerdateien und Speicherabzuege mit Hex-Offsets und Patch-Generator.
 - **Verzeichnisstruktur-Vergleich**: Schnelles Scannen von Ordnern zur Erkennung hinzugefuegter, geaenderter und geloeschter Dateien.
-- **Streaming-Hashing**: Schnelle Integritaetspruefung und Abgleich von Dateien ueber SHA-256, MD5 und CRC32.
+- **Streaming-Hashing**: Schnelle Integritätsprüfung und Abgleich von Dateien über SHA-256, MD5 und CRC32.
 
 Laden Sie Setup.exe oder das Archiv Portable.zip aus den GitHub Releases herunter oder starten Sie python stormcomparing.py direkt aus dem Quellcode.
 
